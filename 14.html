@@ -1,0 +1,118 @@
+
+
+<html>
+<head>
+    <title>String and Math Functions</title>
+</head>
+
+<body style="font-family: Arial; margin: 20px; background-color: #fafafa;">
+
+    <div style="background-color: white; border: 1px solid #ccc; padding: 15px; margin-bottom: 20px;">
+
+        <h2 style="color: black;">1. String Functions</h2>
+
+        <p>
+            A string is a sequence of characters enclosed within single quotes, double quotes, or backticks. In JavaScript, string functions are used to perform different operations on text, such as finding the length, changing uppercase and lowercase letters, searching for characters, replacing words, extracting parts of a string, and joining strings.
+
+JavaScript provides several built-in string properties and methods that make string manipulation easier and reduce the need to write lengthy code.
+        </p>
+
+        <pre style="background-color: #f0f0f0; padding: 10px;">
+text.length
+text.toUpperCase()
+text.toLowerCase()
+text.trim()
+text.charAt(6)
+text.indexOf("Script")
+text.replace("Java", "ECMA")
+text.slice(1, 5)
+text.concat(" is awesome!")
+        </pre>
+
+        <button onclick="runStringFunctions()" style="background-color: black; color: white; padding: 8px 12px; border: none;">
+            Run String Functions
+        </button>
+
+        <div id="stringOutput"></div>
+
+    </div>
+
+
+    <div style="background-color: white; border: 1px solid #ccc; padding: 15px; margin-bottom: 20px;">
+
+        <h2 style="color: black;">2. Math Functions</h2>
+
+        <p>
+            Math functions in JavaScript are built-in properties and methods of the Math object. They are used to perform mathematical calculations such as finding square roots, calculating powers, rounding numbers, finding maximum and minimum values, and generating random numbers.
+
+The JavaScript Math object provides many useful mathematical operations without requiring additional libraries. Most Math methods return numeric values, and the Math.PI property provides the value of pi.
+        </p>
+
+        <pre style="background-color: #f0f0f0; padding: 10px;">
+Math.PI
+Math.sqrt(25)
+Math.pow(2, 3)
+Math.abs(-10)
+Math.ceil(4.3)
+Math.floor(4.9)
+Math.round(4.5)
+Math.random()
+Math.max(10, 20, 30)
+Math.min(10, 20, 30)
+        </pre>
+
+        <button onclick="runMathFunctions()" style="background-color: black; color: white; padding: 8px 12px; border: none;">
+            Run Math Functions
+        </button>
+
+        <div id="mathOutput"></div>
+
+    </div>
+
+
+    <script>
+
+        function runStringFunctions() {
+
+            let text = "Hello JavaScript!";
+
+            let output = `
+                Original String: ${text}<br>
+                Length: ${text.length}<br>
+                Uppercase: ${text.toUpperCase()}<br>
+                Lowercase: ${text.toLowerCase()}<br>
+                Trimmed: ${text.trim()}<br>
+                Character at 6: ${text.charAt(6)}<br>
+                Index of script: ${text.indexOf("Script")}<br>
+                Replaced: ${text.replace("Java", "ECMA")}<br>
+                Slice(1, 5): ${text.slice(1, 5)}<br>
+                Concatenated: ${text.concat(" is awesome!")}
+            `;
+
+            document.getElementById("stringOutput").innerHTML = output;
+        }
+
+
+        function runMathFunctions() {
+
+            let output = `
+                PI: ${Math.PI}<br>
+                Square Root of 25: ${Math.sqrt(25)}<br>
+                2 Power 3: ${Math.pow(2, 3)}<br>
+                Absolute Value of -10: ${Math.abs(-10)}<br>
+                Ceil(4.3): ${Math.ceil(4.3)}<br>
+                Floor(4.9): ${Math.floor(4.9)}<br>
+                Round(4.5): ${Math.round(4.5)}<br>
+                Random (0-1): ${Math.random()}<br>
+                Maximum (10, 20, 30): ${Math.max(10, 20, 30)}<br>
+                Minimum (10, 20, 30): ${Math.min(10, 20, 30)}
+            `;
+
+            document.getElementById("mathOutput").innerHTML = output;
+        }
+
+    </script>
+
+</body>
+</html>
+
